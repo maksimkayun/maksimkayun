@@ -11,7 +11,7 @@
 
 ## 🚀 About Me
 
-Middle .NET developer with 3+ years of experience building high-load microservice systems for the telecommunications sector. I specialize in creating fault-tolerant solutions using modern Cloud Native technologies.
+Middle .NET developer with 4+ years of experience building high-load microservice systems for the telecommunications sector. I specialize in creating fault-tolerant solutions using modern Cloud Native technologies and delivering production-ready platforms.
 
 - 🏢 Currently working at **MTS Web Services LLC** on a telecom platform
 - 🎓 Education: **Russian University of Transport (MIIT)**, Computer Science
@@ -55,9 +55,11 @@ Middle .NET developer with 3+ years of experience building high-load microservic
 
 ## 🏆 Key Achievements
 
-- ✅ Designed and implemented Inventory services from scratch for a new MTS telecom platform, reducing client request processing time
-- ✅ Served as Scrum Master, ensuring timely delivery of 5+ product increments
-- ✅ Participated in the strategic transformation of the company's IT landscape, transitioning from monolithic to microservice architecture
+- ✅ **Successfully deployed MTS Telecom Platform to production**, handling real customer traffic and critical telecom operations
+- ✅ **Designed and implemented customer Inventory services from scratch**, managing client equipment, subscriptions, and service lifecycle in the telecommunications domain
+- ✅ **Reduced client request processing time** through optimized microservice architecture and efficient data management
+- ✅ **Served as Scrum Master**, ensuring timely delivery of 5+ product increments and maintaining team productivity
+- ✅ **Led strategic IT transformation** from monolithic to microservice architecture, improving scalability and system maintainability
 
 ## 📚 Currently Learning
 
