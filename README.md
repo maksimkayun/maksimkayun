@@ -17,7 +17,7 @@
 
 Backend developer focused on Go, with 4+ years of experience building high-load microservice systems and a strong C#/.NET background. I specialize in creating fault-tolerant solutions using modern Cloud Native technologies and delivering production-ready platforms.
 
-- 🏢 Currently working at **MTS Web Services LLC** on **Enablement Platform / Product Inventory** — a repository for customer data across the ecosystem
+- 🏢 Currently working at **MTS Web Services LLC** on **Enablement Platform / Product Inventory** — a data repository for customer products across the entire ecosystem.
 - 🔄 Previously worked on **MWS Telecom Platform**
 - 🎓 Education: **Russian University of Transport (MIIT)**, Computer Science
 - 🌍 Location: Moscow, Russia
